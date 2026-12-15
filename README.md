@@ -169,7 +169,7 @@ SELECT COUNT(id) FROM proviant;
 ### Задание 13 (Завершение работы и проверка файла БД)
 ```text
 .quit
-ls proviant_db
+ls -lh proviant_db
 cat proviant_db
 ```
 ### Результат
